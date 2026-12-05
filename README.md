@@ -12,7 +12,7 @@ Noctalia Greeter is a minimal, customizable Wayland login greeter available dire
 
 | Meta           | Description                                                                                     |
 | -------------- | ----------------------------------------------------------------------------------------------- |
-| Architecture   | [x86_64](https://archlinux.org/packages/?arch=x86_64 "Browse packages for x86_64 architecture") |
+| Architecture   | x86_64 |
 | Repository     | base                                                                                            |
 | Upstream       | https://github.com/noctalia-dev/noctalia-greeter                                                |
 | License(s)     |                                                                                                 |
