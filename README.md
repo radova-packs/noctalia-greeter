@@ -16,7 +16,7 @@ Noctalia Greeter is a minimal, customizable Wayland login greeter available dire
 | Repository     | base                                                                                            |
 | Upstream       | https://github.com/noctalia-dev/noctalia-greeter                                                |
 | License(s)     |                                                                                                 |
-| Maintainers    | Al Muhdil Karim, Kautsar                                                                        |
+| Maintainers    | Al Muhdil Karim, Suyuthi Al Kautsar                                                             |
 | Package Size   | 1.8 MB                                                                                          |
 | Installed Sise | 4.7 MB                                                                                          |
 | Last Buid      |                                                                                                 |
